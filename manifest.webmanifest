@@ -1,0 +1,19 @@
+{
+  "name": "Dashboard de Leads",
+  "short_name": "Leads",
+  "description": "Dashboard de leads, follow-up e agendamentos - Fenômenos Car",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141416",
+  "theme_color": "#141416",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
